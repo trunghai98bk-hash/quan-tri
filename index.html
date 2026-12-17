@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Đăng nhập</title>
+<style id="shell-css">
+  :root{color-scheme:light dark}
+  body{margin:0;min-height:100vh;display:grid;place-items:center;font:15px/1.55 "Segoe UI",system-ui,sans-serif;background:Canvas;color:CanvasText}
+  main{width:min(440px,calc(100vw - 32px));display:grid;gap:14px}
+  h1{font-size:1.4rem;margin:0}
+  p{margin:0}
+  button{font:inherit;font-weight:600;padding:10px 16px;border-radius:8px;border:1px solid #1d5dbe;background:#1d5dbe;color:#fff;cursor:pointer;justify-self:start}
+  button:disabled{opacity:.6;cursor:default}
+  #detail{font-size:.85rem;opacity:.75;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">Đang mở…</h1>
+  <p id="msg" role="status">Vui lòng chờ trong giây lát.</p>
+  <button id="btn" type="button" hidden></button>
+  <p id="detail"></p>
+</main>
+<script src="config.js"></script>
+<script src="msal-browser.min.js"></script>
+<script src="shell.js"></script>
+</body>
+</html>
